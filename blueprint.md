@@ -1,40 +1,31 @@
-# Project Blueprint
+# Blueprint for "What to Eat Today?" Food Recommendation App
 
-## Overview
+## Project Overview
+This project is a simple web application that recommends a random food item to the user. It features a modern, clean design with light and dark mode toggling. When the "메뉴 추천" (Menu Recommendation) button is clicked, it displays a randomly selected food name and a corresponding image.
 
-A web application with three main features: a food recommendation page, a lotto number generator page, and a contact form page for partnership inquiries.
+## Style, Design, and Features
+-   **Food Recommendation:** Users can click a button to get a random food recommendation from a predefined list.
+-   **Dynamic Image Display:** An image corresponding to the recommended food is fetched and displayed.
+-   **Theme Switching:** Users can toggle between a light and dark mode for a personalized viewing experience.
+-   **Modern CSS:**
+    -   Utilizes CSS variables for easy theming (light/dark mode).
+    -   Employs Flexbox for responsive and centered layouts.
+    -   Includes smooth transitions for background and text color changes.
+    -   Features subtle box-shadows for depth on containers and buttons.
+    -   Uses the 'Nunito' font for a clean, modern aesthetic.
+-   **Mobile Responsiveness:** The layout is designed to adapt to various screen sizes.
+-   **Interactive UI:** The button provides visual feedback on hover and click.
 
-## Implemented Features
+## Current Changes Plan
 
-### Food Recommendation Page (Main Page)
+### Objective
+Implement the initial version of the food recommendation website with core functionality and a modern design.
 
-*   **Title:** "오늘 뭐먹지?" (What should I eat today?)
-*   **Food Recommendation Button:** Generates and displays a random food name.
-*   **Food Image Display:** Shows a food image along with an "by 나노바나나" credit, generated using Unsplash based on the food name.
-*   **Navigation:** Links to the Lotto Number Generator page and the Contact Form page.
-
-### Lotto Number Generator Page
-
-*   **Lotto Number Generation:** Generates 6 unique random numbers between 1 and 45.
-*   **Number Display:** Displays the generated numbers in colored circles.
-*   **Responsive Design:** The layout is centered and adapts to different screen sizes.
-*   **Dark Mode (Default):** The application defaults to dark mode with a toggle switch for light mode.
-*   **Navigation:** Links to the Food Recommendation page and the Contact Form page.
-
-### Contact Form Page
-
-*   **Title:** "제휴 문의" (Partnership Inquiry)
-*   **Formspree Integration:** A simple contact form (Name, Email, Message) integrated with Formspree for handling submissions.
-*   **Navigation:** Links to the Food Recommendation page and the Lotto Number Generator page.
-
-## Project Structure Changes
-
-*   `food.html` renamed to `index.html` (now the main entry point).
-*   `food.css` renamed to `style.css`.
-*   `food.js` renamed to `main.js`.
-*   Original `index.html` renamed to `lotto.html`.
-*   Original `style.css` moved to `lotto.css`.
-*   Original `main.js` moved to `lotto.js`.
-*   New `contact.html` created for the inquiry form.
-
-## Current Task: None
+### Steps
+1.  **Create `index.html`:** Set up the basic HTML structure including meta tags, title, links to CSS, and main content areas for the button, food name, and image display, as well as the theme switcher UI. (Completed)
+2.  **Create `style.css`:** Define comprehensive styles for the application, including `body`, `.main-content-wrapper`, `.container`, `h1`, `.instruction-text`, `button`, `#food-display`, `#food-name`, `#food-image`, and the theme switcher. Implement light/dark mode using CSS variables. (Completed)
+3.  **Create `main.js`:** Implement the JavaScript logic for:
+    *   Randomly selecting a food item from a predefined list.
+    *   Updating the displayed food name and image source.
+    *   Handling the theme switch functionality (saving preference to `localStorage`). (Completed)
+4.  **Final Review:** Verify the application's functionality and visual appearance.
